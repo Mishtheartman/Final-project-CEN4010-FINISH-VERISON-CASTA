@@ -1,4 +1,5 @@
 # CASTA demo (Project Prostasía)
+CEN 4010 Final Project (Principles of Software Engineering, FAU, Fall 2026), by Mishael Dornot. Repository:
 
 A small, runnable preview of the Solution Design Report: the deterministic controls
 plus a Streamlit review workbench. **Synthetic data only. The model is scripted, not live.**
@@ -75,6 +76,8 @@ E-0001 · 2025-03-04 · Emergency department visit for neck pain after a rear-en
 E-0002 · 2025-04-15 · Orthopedic follow-up visit
 E-0009 · 2025-05-01 · Clinic front desk visit logged
 each sited there sources,descriptions,date where they were written, Parties  and Verification basis were you and either approve or decline the information
+when accepted it shown it the approve in one of the entries, to reject to have cite a reason to the note then it allow for you to reject it
+When  quarantine 
 3. 
 4.
 5.
