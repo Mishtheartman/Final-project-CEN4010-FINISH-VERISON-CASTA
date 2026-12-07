@@ -80,9 +80,9 @@ when accepted it shown it the approve in one of the entries, to reject to have c
 When  quarantine it showed: `E-0003 · QUOTE_NOT_ON_PAGE · Diagnosis of herniated dis`
 were it should the patents illness and current diagnoses with cite info and page number
  
-3. Created one the test files into PDF to see whether the code would run, in all categories I refuse to open.
+2. Created one the test files into PDF to see whether the code would run, in all categories I refuse to open.
 
-  4
+  3.For `TXT` file `02_attorney_case_summary` and `04_case_follow_up_log`  they had the error message `D-0001 04_case_follow_up_log.txt: failed (PROVIDER_TIMEOUT`, `D-0002 02_attorney_case_summary.txt: failed (PROVIDER_TIMEOUT)`
   
   
 
