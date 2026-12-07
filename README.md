@@ -62,7 +62,13 @@ The `casta` package itself is unchanged. The CLI (`python -m casta demo`) still 
 | C11 snapshots and export (R11) | `core.Store.build_draft / accept_snapshot / export_csv` |
 | X1 access control, X2 audit log | `core.Store._auth`, `core.Store._log` |
 
-## Not built (by design for this preview)
+
+## Demo test results
+For the  test paralegal.demo was during 2026-12 -1 able to run a extracted file  Ex1  and can tell there is no AI displays no quarantine, and has shown it can
+be able to Audit log
+
+
+## limitations
 
 - No live model. To plug one in, write a callable `extractor(doc) -> {"model_run_id": str, "candidates": [...]}` using the candidate schema in `sample_data.py`; everything downstream (Gate, tagger, review) is unchanged. Send only synthetic data.
 - No PDF parsing or OCR (documents are text pages), no database (in-memory, resets on reload), local demo accounts only.
