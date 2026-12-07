@@ -1,8 +1,8 @@
 # CASTA demo (Project Prostasía)
 CEN 4010 Final Project (Principles of Software Engineering, FAU, Fall 2026), by Mishael Dornot. Repository:
+https://github.com/Mishtheartman/Final-project-CEN4010-FINISH-VERISON-CASTA.git
 
-A small, runnable preview of the Solution Design Report: the deterministic controls
-plus a Streamlit review workbench. **Synthetic data only. The model is scripted, not live.**
+CASTA (Project Prostasía) is a prototype legal case chronology review tool designed for paralegals and attorneys to upload case documents and generate proposed timeline events via an AI model. Users can review, edit, verify, and approve or reject these events before inclusion in official records. The system checks source quotes, flags conflicting information, and maintains access controls with an audit log. Its Streamlit interface features six tabs for document management and audit history. Currently using only synthetic data, it lacks a live AI model, OCR, full PDF parsing, and database capabilities, resulting in data resets upon reloading the application.
 
 ## Run
 
@@ -70,18 +70,21 @@ be able to Audit log
 This one was part was design to see if it had worked and it running properly 
 Then for next few tests I found txt via GenAI in order to see if the prototype ran smoothly
 1. For medical file the prototpe in propose generate E-0006 · 2025-03-02 · Collision at Main Street and 5th Avenue
-E-0004 · 2025-03-03 · Collision at Main Street and 5th Avenue (insurer date of loss)
+`E-0004 · 2025-03-03 · Collision at Main Street and 5th Avenue (insurer date of loss)
 E-0005 · 2025-03-12 · Insurer claim notice issued
 E-0001 · 2025-03-04 · Emergency department visit for neck pain after a rear-end collision
 E-0002 · 2025-04-15 · Orthopedic follow-up visit
-E-0009 · 2025-05-01 · Clinic front desk visit logged
+E-0009 · 2025-05-01 · Clinic front desk visit logged`
 each sited there sources,descriptions,date where they were written, Parties  and Verification basis were you and either approve or decline the information
 when accepted it shown it the approve in one of the entries, to reject to have cite a reason to the note then it allow for you to reject it
-When  quarantine 
-3. 
-4.
-5.
-6.
+When  quarantine it showed: `E-0003 · QUOTE_NOT_ON_PAGE · Diagnosis of herniated dis`
+were it should the patents illness and current diagnoses with cite info and page number
+ 
+3. Created one the test files into PDF to see whether the code would run, in all categories I refuse to open.
+
+  4
+  
+  
 
 ## limitations
 
