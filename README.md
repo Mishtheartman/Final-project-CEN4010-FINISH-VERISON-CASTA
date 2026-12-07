@@ -11,7 +11,7 @@ streamlit run app.py          # the workbench
 python -m unittest -v         # 39 tests: controls + prostasia-casta bridge (standard library only)
 ```
 
-## Try this (about 5 minutes)
+## Try this 
 
 1. Sidebar: **Load sample matter** (signed in as `paralegal.demo`).
 2. **Quarantine** tab: a fabricated quote ("herniated disc") was caught by the Source-Quote Gate (FR-11).
@@ -66,7 +66,19 @@ The `casta` package itself is unchanged. The CLI (`python -m casta demo`) still 
 ## Demo test results
 For the  test paralegal.demo was during 2026-12 -1 able to run a extracted file  Ex1  and can tell there is no AI displays no quarantine, and has shown it can
 be able to Audit log
-
+This one was part was design to see if it had worked and it running properly 
+Then for next few tests I found txt via GenAI in order to see if the prototype ran smoothly
+1. For medical file the prototpe in propose generate E-0006 · 2025-03-02 · Collision at Main Street and 5th Avenue
+E-0004 · 2025-03-03 · Collision at Main Street and 5th Avenue (insurer date of loss)
+E-0005 · 2025-03-12 · Insurer claim notice issued
+E-0001 · 2025-03-04 · Emergency department visit for neck pain after a rear-end collision
+E-0002 · 2025-04-15 · Orthopedic follow-up visit
+E-0009 · 2025-05-01 · Clinic front desk visit logged
+each sited there sources,descriptions,date where they were written, Parties  and Verification basis were you and either approve or decline the information
+3. 
+4.
+5.
+6.
 
 ## limitations
 
