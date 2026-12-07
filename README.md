@@ -48,6 +48,7 @@ The bridge finds prostasia-casta in this order:
 The `casta` package itself is unchanged. The CLI (`python -m casta demo`) still works on its own.
 `test_bridge.py` covers the integration and is skipped if prostasia-casta is not found.
 
+local URL http://localhost:8501
 ## What maps to what
 
 | Report component | File / function |
