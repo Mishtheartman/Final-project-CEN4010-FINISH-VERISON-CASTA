@@ -9,7 +9,7 @@ CASTA (Project Prostasía) is a prototype legal case chronology review tool desi
 ```bash
 pip install -r requirements.txt
 streamlit run app.py          # the workbench
-python -m unittest -v         # 39 tests: controls + prostasia-casta bridge (standard library only)
+python -m unittest -v         
 ```
 
 ## Try this 
